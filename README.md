@@ -18,3 +18,6 @@ r2modman: import `mdoodm-AutoClearTrash-1.0.0.zip` with **Import local mod**, or
 Every frame it checks: in the `Main` scene, local player exists, save finished loading, and (by default) you are the host. When the interval elapses it calls `Il2CppScheduleOne.Console.SubmitCommand(command)` — the same path as typing the command in the game's console. The timer pauses while loading and resets on each save load.
 
 Built with AI assistance (Claude).
+
+## License
+Copyright (c) 2026 mdoodm. Licensed under [GPL-3.0-or-later](LICENSE).
